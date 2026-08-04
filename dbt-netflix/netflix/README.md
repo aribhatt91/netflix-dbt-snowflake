@@ -1,8 +1,7 @@
 Welcome to your new dbt project!
 
-### Check the `__raw-data__` folder
-
-The `__raw-data__` contains the CSV files for creating the raw databases.
+Get the raw data for the project from: [here](https://grouplens.org/datasets/movielens/20m/)
+Check `bootstrap.md` for instructions to load raw data in snowflake
 
 ### Using the starter project
 
