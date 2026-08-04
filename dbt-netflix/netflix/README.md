@@ -1,13 +1,18 @@
 Welcome to your new dbt project!
 
+### Check the `__raw-data__` folder
+
+The `__raw-data__` contains the CSV files for creating the raw databases.
+
 ### Using the starter project
 
 Try running the following commands:
+
 - dbt run
 - dbt test
 
-
 ### Resources:
+
 - Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
 - Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
 - Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
